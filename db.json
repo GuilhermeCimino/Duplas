@@ -1,0 +1,23 @@
+{
+  "duplas": [
+    {
+      "id": "3FUE4azs2xA",
+      "nome_dupla": "los joanos",
+      "integrante_2": "joao e joao",
+      "competicao": "copa joao",
+      "ranking": 8,
+      "data_criacao": "4/16/2026",
+      "confirmado": true
+    },
+    {
+      "id": "_a-6EAVz1lE",
+      "nome_dupla": "os joaos",
+      "integrante_2": "joao e joao",
+      "competicao": "copa joao",
+      "ranking": 9,
+      "data_criacao": "4/16/2026",
+      "confirmado": true
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
